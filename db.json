@@ -1,0 +1,43 @@
+{
+    "countries": [
+        {
+            "id": 1,
+            "name": "Uzbekistan",
+            "capital": "Tashkent",
+            "img": "https://media.istockphoto.com/id/967650550/ru/%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F/%D1%84%D0%BB%D0%B0%D0%B3-%D1%83%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0.jpg?s=612x612&w=0&k=20&c=je2Jl2vAgRqySxdGJVCv9I3SzZ_bTJ8ZIrKmmjgT1Ls="
+        },
+        {
+            "id": 2,
+            "name": "Kazakhstan",
+            "capital": "Astana",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHB_r_QpuTCoJCXc85EO_jAxnlZitFeZVdtQ&s"
+        },
+        {
+            "id": 3,
+            "name": "USA",
+            "capital": "Washington D.C.",
+            "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/960px-Flag_of_the_United_States.svg.png"
+        }
+    ],
+ 
+  "users": [
+    {
+      "id": 1,
+      "name": "Akbar",
+      "email": "akbar@example.com",
+      "age": 20
+    },
+    {
+      "id": 2,
+      "name": "Charos",
+      "email": "charos@example.com",
+      "age": 18
+    },
+    {
+      "id": 3,
+      "name": "Krasavchik",
+      "email": "Krasavchik@example.com",
+      "age": 22
+    }
+  ]
+}
